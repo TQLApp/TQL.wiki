@@ -11,7 +11,7 @@ Generally however you will use the Tql.DebugApp project. This app differs from T
 - All plugins are loaded automatically. If you're creating a new plugin, you should make sure it's added to Tql.DebugApp also to simplify development.
 - The app is run in debug mode. This enabled console logging, disables automatic updates and changes a few other minor things to simplify development.
 
-TQL has support for environments
+TQL has support for environments:
 
 ![](Environments%20Screenshot.png)
 
