@@ -132,3 +132,9 @@ The cog icon opens the configuration screen:
 The help icon opens the wiki:
 
 ![](Images/Help%20icon.png)
+
+# Notification icon
+
+![](Images/Notification%20icon.png)
+
+TQL adds a notification icon to the task tray. The search window opens if you click this. If you right click this, the above menu appears.
