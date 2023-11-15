@@ -1,6 +1,7 @@
 **[[Home]]**<br/>
 ***
-**User documentation**<br/>
+**User documentation**
+
 **[[Getting started]]**<br/>
 **[[Using the app]]**<br/>
 **[[Configuration]]**<br/>
@@ -13,7 +14,8 @@
 - [[Microsoft Teams plugin]]
 - [[Outlook plugin]]
 ***
-**Developer documentation**<br/>
+**Developer documentation**
+
 **[[Development environment]]**<br/>
 **[[Creating a plugin]]**<br/>
 **[[Localizing TQL]]**<br/>
