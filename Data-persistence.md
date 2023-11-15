@@ -9,6 +9,8 @@ The app manages two sets of files:
 - `%LOCALAPPDATA%\TQL - %ENV%`: Stores binaries and cache data.
 - `%APPDATA%\TQL - %ENV%`: Stores user data like configuration and connection details.
 
+There's an outstanding issue [#31](../issues/31) to support roaming profiles.
+
 # Registry storage
 
 All registry data is stored under `Computer\HKEY_CURRENT_USER\Software\TQL - %ENV%`.
