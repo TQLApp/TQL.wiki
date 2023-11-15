@@ -13,6 +13,6 @@ Generally however you will use the Tql.DebugApp project. This app differs from T
 
 TQL has support for environments:
 
-![](Environments%20Screenshot.png)
+![](Environments%20screenshot.png)
 
 Three environments have been added to the launch settings. Normally you use the debug environment to not interfere with your main installation of TQL. There's a separate Quick Start environment to simplify testing of the quick start tutorial.

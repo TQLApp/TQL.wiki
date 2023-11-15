@@ -1,0 +1,30 @@
+{
+  "name": "bin",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "add-dashes": "ts-node rewrite-dashes.ts --mode add",
+    "remove-dashes": "ts-node rewrite-dashes.ts --mode remove"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "arrowParens": "avoid",
+    "printWidth": 120
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/yargs": "^17.0.31",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "description": "",
+  "repository": {
+    "url": "https://github.com/pvginkel/TQL"
+  },
+  "dependencies": {
+    "yargs": "^17.7.2"
+  }
+}
