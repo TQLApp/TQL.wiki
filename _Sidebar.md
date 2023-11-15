@@ -1,12 +1,12 @@
-**[[Home]]**
+**[[Home]]**<br>
 ***
-**User documentation**
-**[[Getting started]]**
-**[[Using the app]]**
-**[[Configuration]]**
-**[[Plugins]]**
+**User documentation**<br>
+**[[Getting started]]**<br>
+**[[Using the app]]**<br>
+**[[Configuration]]**<br>
+**[[Plugins]]**<br>
 ***
-**Developer documentation**
-**[[Development environment]]**
-**[[Creating a plugin]]**
-**[[Localizing TQL]]**
+**Developer documentation**<br>
+**[[Development environment]]**<br>
+**[[Creating a plugin]]**<br>
+**[[Localizing TQL]]**<br>
