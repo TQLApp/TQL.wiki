@@ -1,6 +1,6 @@
 **[[Home]]**<br/>
 ***
-**User documentation**
+**User documentation**<br/>
 
 **[[Getting started]]**<br/>
 **[[Using the app]]**<br/>
