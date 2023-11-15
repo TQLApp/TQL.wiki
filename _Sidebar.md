@@ -1,5 +1,5 @@
-**[[Home]]**<br/>
-***
+**[[Home]]**
+
 **User documentation**
 
 **[[Getting started]]**<br/>
@@ -13,7 +13,7 @@
 - [[JIRA plugin]]
 - [[Microsoft Teams plugin]]
 - [[Outlook plugin]]
-***
+
 **Developer documentation**
 
 **[[Development environment]]**<br/>
