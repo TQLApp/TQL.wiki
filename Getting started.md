@@ -1,6 +1,6 @@
 When you install the app, the quick start tutorial will guide you through the setup of TQL. Just follow the steps to start using Techie's Quick Launcher.
 
-![](Quick%20start%20screenshot.png)
+![](Images/Quick%20start%20screenshot.png)
 
 The tutorial walks you through the following steps:
 
