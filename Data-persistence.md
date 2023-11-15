@@ -4,9 +4,10 @@ This page describes all pages where TQL stores data on the users machine. When t
 
 The installer installs binaries into `%LOCALAPPDATA%\Programs\TQL`. This location is not edited by the app at runtime and is wholly owned by the installer.
 
-The app manages two sets of files. Binaries and cache data is stored in `%LOCALAPPDATA%\TQL - %ENV%`. Every environment has its own copy.
+The app manages two sets of files:
 
-Runtime data is stores in `%APPDATA%\TQL - %ENV%`.
+- `%LOCALAPPDATA%\TQL - %ENV%`: Stores binaries and cache data.
+- `%APPDATA%\TQL - %ENV%`: Stores user data like configuration and connection details.
 
 # Registry storage
 
