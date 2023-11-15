@@ -13,4 +13,4 @@ There's an outstanding issue [#31](../issues/31) to support roaming profiles.
 
 # Registry storage
 
-All registry data is stored under `Computer\HKEY_CURRENT_USER\Software\TQL - %ENV%`.
+All registry data is stored under `Computer\HKEY_CURRENT_USER\Software\TQL - %ENV%`. The installer also stores some data under the registry key owned by the primary environment. This means that this environment key has shared ownership between the app and the installer.
