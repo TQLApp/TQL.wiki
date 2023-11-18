@@ -1,7 +1,4 @@
-**[[Home]]**
-
-**User documentation**
-
+**[[Home]]**<br/>
 **[[Getting started]]**<br/>
 **[[Using the app]]**<br/>
 **[[Configuration]]**<br/>
@@ -13,10 +10,3 @@
 - [[JIRA plugin]]
 - [[Microsoft Teams plugin]]
 - [[Outlook plugin]]
-
-**Developer documentation**
-
-**[[Development environment]]**<br/>
-**[[Creating a plugin]]**<br/>
-**[[Localizing TQL]]**<br/>
-**[[Data persistence]]**<br/>
