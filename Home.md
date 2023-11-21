@@ -11,11 +11,15 @@ The primary use of the app is to quickly navigate to things you need every day, 
 - Quick start tutorial to get you up and running quickly.
 - Advanced search capabilities. You'll forget how to use the web apps once you get used to TQL 😀.
 
+# Installation
+
+You need to download and install the setup to run Techie's Quick Launcher. Go to the [latest release](https://github.com/TQLApp/TQL/releases/latest) page and under **Assets**, download the **MSI** file. Have a look at the [Getting started](Getting%20started.md) page to see how you can get yourself up and running.
+
 # Documentation
 
 Use the following links or the links in the sidebar to navigate to the documentation:
 
-- [[Getting started]]
-- [[Using the app]]
-- [[Configuration]]
-- [[Plugins]]
+- [Getting started](Getting%20started.md)
+- [Using the app](Using%20the%20app.md)
+- [Configuration](Configuration.md)
+- [Plugins](Plugins.md)
