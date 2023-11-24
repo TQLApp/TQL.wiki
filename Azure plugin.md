@@ -20,4 +20,4 @@ When you start a search, you'll be asked to authenticate with Azure. The followi
 
 ![](Images/Azure%20credentials.png)
 
-Click OK to enter your credentials. Note that if you have access to more than one Azure environment, that you enter the right credentials. This dialog will show what environment requires your credentials.
+Click OK to enter your credentials. A page will open in your browser to allow you to enter your credentials. Note that if you have access to more than one Azure environment, that you enter the right credentials. This dialog will show what environment requires your credentials.
