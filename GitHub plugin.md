@@ -12,7 +12,13 @@ Use the configuration screen to setup GitHub environments.
 
 ![](Images/GitHub%20configuration.png)
 
-You can setup multiple environments if you have access to more than one. To setup a GitHub account, you just need to provide a name. The name is used to disambiguate multiple environments. It'll be appended to the search category, e.g. "GitHub Issue (pvginkel)". This is only done if you have access to more than one environment.
+You can setup connections to multiple environments if you have access to more than one.
+
+Click **Add** to add a new connection.
+
+![](Images/GitHub%20edit%20connection.png)
+
+To setup a GitHub account, you just need to provide a name. The name is used to disambiguate multiple environments. It'll be appended to the search category, e.g. "GitHub Issue (pvginkel)". This is only done if you have access to more than one environment.
 
 When you start a search, you'll be asked to authenticate with GitHub. The following screen will pop up:
 

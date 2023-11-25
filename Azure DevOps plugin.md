@@ -19,7 +19,11 @@ Use the configuration screen to setup Azure DevOps environments.
 
 ![](Images/Azure%20DevOps%20configuration.png)
 
-You can setup multiple environments if you have access to more than one, e.g. your company and your personal Azure DevOps environment.
+You can setup connections to multiple environments if you have access to more than one, e.g. your company and your personal Azure DevOps environment.
+
+Click **Add** to add a new connection.
+
+![](Images/Azure%20DevOps%20edit%20connection.png)
 
 To setup access to an Azure DevOps environment, you have to give it a name, a URL and a PAT token. The name is used to disambiguate multiple environments. It'll be appended to the search category, e.g. "Azure Board (pvginkel)". This is only done if you have access to more than one environment.
 

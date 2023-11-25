@@ -17,9 +17,13 @@ Use the configuration screen to setup JIRA environments.
 
 ![](Images/JIRA%20configuration.png)
 
-You can setup multiple environments if you have access to more than one, e.g. your company and your personal JIRA environment.
+You can setup connections to multiple environments if you have access to more than one, e.g. your company and your personal JIRA environment.
 
-To setup access to a JIRA environment, you have to provide the following information:
+Click **Add** to add a new connection.
+
+![](Images/JIRA%20edit%20connection.png)
+
+A connection to a JIRA environment requires the following fields to be entered:
 
 - Name of the environment. The name is used to disambiguate multiple environments. It'll be appended to the search category, e.g. "JIRA Issue (pvginkel)". This is only done if you have access to more than one environment.
 - URL is the URL to your JIRA environment. This should be something similar to https://yourcompany.atlassian.net/.

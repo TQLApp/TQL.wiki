@@ -6,7 +6,11 @@ Use the configuration screen to setup Azure environments.
 
 ![](Images/Azure%20configuration.png)
 
-You can setup multiple environments if you have access to more than one, e.g. your company and your personal Azure environment.
+You can setup connections to multiple environments if you have access to more than one, e.g. your company and your personal Azure environment.
+
+Click **Add** to add a new connection.
+
+![](Images/Azure%20edit%20connection.png)
 
 To setup access to an Azure environment, you have to give it a name and provide the Tenant ID. You can find the Tenant ID in the Azure Portal website. You can retrieve this from the Azure Portal site by searching for the "Microsoft Entra ID", or in the directory:
 

@@ -6,9 +6,13 @@ Use the configuration screen to setup Confluence environments.
 
 ![](Images/Confluence%20configuration.png)
 
-You can setup multiple environments if you have access to more than one, e.g. your company and your personal Confluence environment.
+You can setup connections to multiple environments if you have access to more than one, e.g. your company and your personal Confluence environment.
 
-To setup access to a Confluence environment, you have to provide the following information:
+Click **Add** to add a new connection.
+
+![](Images/Confluence%20edit%20connection.png)
+
+A connection to a Confluence environment requires the following fields to be entered:
 
 - Name of the environment. The name is used to disambiguate multiple environments. It'll be appended to the search category, e.g. "Confluence Search (pvginkel)". This is only done if you have access to more than one environment.
 - URL is the URL to your Confluence environment. This should be something similar to https://yourcompany.atlassian.net/wiki.
