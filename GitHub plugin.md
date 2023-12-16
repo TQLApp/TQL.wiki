@@ -24,26 +24,10 @@ When you start a search, you'll be asked to authenticate with GitHub. The follow
 
 ![](Images/GitHub%20authentication.png)
 
-Click OK to enter your credentials. Note that if you have access to more than one GitHub environment, that you enter the right credentials.
+Click **OK** to enter your credentials. Note that if you have access to more than one GitHub environment, that you enter the right credentials. The following page will open in the browser:
 
-When you click OK, the following screen will pop up:
+![](Images/GitHub%20authorize.png)
 
-![](Images/GitHub%20device%20code.png)
+Decide which organizations you want to give TQL access to if you have any that require you to grant access. Then, scroll down and click **Authorize (yourself)**:
 
-TQL uses the device code authentication mechanism:
-
-- Click on the copy button. This will copy the device code onto the clipboard.
-  
-- Open the **Open Device Activation Page** button.
-  
-- Paste the device code:
-  
-  ![](Images/GitHub%20device%20activation.png)
-
-- Click **Continue**. The following page will show:
-  
-  ![](Images/GitHub%20authorize.png)
-
-- Decide which organizations you want to give TQL access to if you have any that require you to grant access. Then, scroll down and click **Authorize (yourself)**:
-  
-  ![](Images/GitHub%20authorize%20confirmation.png)
+![](Images/GitHub%20authorize%20confirmation.png)
